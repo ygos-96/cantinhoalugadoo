@@ -49,7 +49,7 @@ export const buyBtn = (p, cls = '') => `<a class="btn !px-3 ${cls}" href="${esc(
 export const adNote = (cls = '') => `<p class="text-[11px] leading-tight text-muted ${cls}">Publicidade: link de afiliado.</p>`;
 
 const precoLine = (p) => (cfg.showPrices
-  ? `<p class="leading-tight"><strong class="text-base font-semibold text-ink sm:text-lg">${brl(p.preco)}</strong>${p.precoAntigo ? ` <span class="text-xs text-muted line-through sm:text-sm">${brl(p.precoAntigo)}</span>` : ''}<span class="block text-xs text-muted">em ${esc(cfg.dataConsultada.slice(0, 5))} · pode variar</span></p>`
+  ? `<p class="leading-tight"><strong class="text-base font-semibold text-ink sm:text-lg">${brl(p.preco)}</strong>${p.precoAntigo ? ` <span class="text-xs text-muted line-through sm:text-sm">${brl(p.precoAntigo)}</span>` : ''}<span class="block text-xs text-muted">em ${esc((p.dataConsultada || cfg.dataConsultada).slice(0, 5))} · pode variar</span></p>`
   : '');
 
 /* ---------- cards ---------- */

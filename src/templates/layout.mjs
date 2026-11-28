@@ -104,7 +104,7 @@ ${body}
         <p class="text-xs font-semibold uppercase tracking-[.14em] text-olive-200">Sobre</p>
         <ul class="mt-4 space-y-2.5 text-sm">
           <li><a class="text-white/90 no-underline hover:underline" href="/sobre/">Sobre</a></li>
-          <li><a class="text-white/90 no-underline hover:underline" href="/contato/">Contato</a></li>
+          <li><a class="text-white/90 no-underline hover:underline" href="/contato/">Contato</a> <span class="text-white/40">·</span> <a class="break-all text-white/90 no-underline hover:underline" href="mailto:${esc(cfg.contactEmail)}">${esc(cfg.contactEmail)}</a></li>
           <li><a class="text-white/90 no-underline hover:underline" href="/como-funciona/">Como funciona</a></li>
           <li><a class="text-white/90 no-underline hover:underline" href="/transparencia-afiliados/">Transparência</a></li>
           <li><a class="text-white/90 no-underline hover:underline" href="/privacidade/">Privacidade</a></li>

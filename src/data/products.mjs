@@ -88,7 +88,7 @@ export const products = [
   {
     id: 11, area: 'decoracao', nome: 'Abajur luminária de mesa moderno, com lâmpada',
     link: 'https://meli.la/2A5cbwd', img: 'https://http2.mlstatic.com/D_NQ_NP_2X_733155-MLB120249520249_102026-F-abajur-luminaria-de-mesa-sala-quarto-moderno-com-lampada.webp',
-    preco: 52.10, precoAntigo: 59.90,
+    preco: 46.00, precoAntigo: null, dataConsultada: '27/11/2026',
     vendedor: 'Marx Greg 3D (loja oficial)', reputacao: 'MercadoLíder Gold', nota: '4,6', opinioes: '1.511 opiniões', vendidos: '+50 mil vendidos', frete: 'Full',
     por: 'Luz de mesa que só precisa de tomada. O título informa que a lâmpada acompanha.',
     confira: 'Confira a voltagem e o tipo de soquete no anúncio. É a de menor nota da lista (4,6), ainda assim com muitas opiniões.',
@@ -104,7 +104,7 @@ export const products = [
   {
     id: 13, area: 'decoracao', nome: 'Luminária barra de LED com sensor de movimento, recarregável',
     link: 'https://meli.la/2Yv7ABH', img: 'https://http2.mlstatic.com/D_NQ_NP_2X_690774-MLB103079448137_122025-F-luminaria-barra-led-sensor-movimento-recarregavel-armario.webp',
-    preco: 36.99, precoAntigo: 52.85,
+    preco: 30.33, precoAntigo: null, dataConsultada: '27/11/2026',
     vendedor: 'JOHNNY HOME LIGHTING', reputacao: 'MercadoLíder', nota: '4,7', opinioes: '3.341 opiniões', vendidos: '+10 mil vendidos', frete: 'Full',
     por: 'Barra de luz com sensor de movimento e bateria recarregável, para armários e cantos escuros, sem passar fio.',
     confira: 'Veja no anúncio como ela se fixa e quanto dura a bateria.',
@@ -128,7 +128,7 @@ export const products = [
   {
     id: 17, area: 'decoracao', nome: 'Papel de parede adesivo tijolinho, rolo de 5 m',
     link: 'https://meli.la/2J5QLAU', img: 'https://http2.mlstatic.com/D_NQ_NP_2X_737274-MLB117265328920_102026-F-papel-de-parede-tijolo-tijolinho-para-sala-quarto-rolo-5m.webp',
-    preco: 35.90, precoAntigo: null,
+    preco: 34.00, precoAntigo: null, dataConsultada: '27/11/2026',
     vendedor: 'BAZAR MIX', reputacao: 'MercadoLíder', nota: '4,7', opinioes: '1.227 opiniões', vendidos: '+10 mil vendidos', frete: 'Full',
     por: 'Muda o visual de uma parede sem obra.',
     confira: 'É adesivo: veja no anúncio se é removível e como a sua parede (tinta, textura) reage. Em imóvel alugado, veja o que o contrato diz sobre alterações.',
@@ -144,7 +144,7 @@ export const products = [
   {
     id: 19, area: 'decoracao', nome: 'Cortina blackout 2,00 x 1,80 m, tecido grosso, cor gelo',
     link: 'https://meli.la/1A91enc', img: 'https://http2.mlstatic.com/D_NQ_NP_2X_894305-MLA99953148985_112025-F.webp',
-    preco: 46.90, precoAntigo: 78.90,
+    preco: 55.90, precoAntigo: null, dataConsultada: '27/11/2026',
     vendedor: 'Mageal (loja oficial)', reputacao: 'MercadoLíder Platinum', nota: '4,7', opinioes: '127.285 opiniões', vendidos: '+10 mil vendidos', frete: 'Full',
     por: 'Cortina blackout que corta a luz, na cor gelo, que combina com ambientes claros. É a mais avaliada de toda a lista.',
     confira: 'Meça a largura da janela e o pé-direito: o tamanho é 2,00 x 1,80 m.',
