@@ -26,21 +26,30 @@ export function home() {
 
   const body = `
 <section class="border-b border-line bg-linen">
-  <div class="wrap grid items-center gap-8 py-10 sm:py-14 lg:grid-cols-[1fr_1.1fr] lg:gap-14">
+  <div class="wrap grid items-center gap-8 py-7 sm:py-14 lg:grid-cols-[1fr_1.1fr] lg:gap-14">
     <div>
       <p class="eyebrow">Apartamento pequeno ou alugado</p>
-      <h1 class="mt-3 text-4xl font-semibold leading-[1.1] sm:text-5xl">Casa com cara de sua, sem obra e sem furar parede</h1>
+      <h1 class="mt-3 text-3xl font-semibold leading-[1.1] sm:text-5xl">Casa com cara de sua, sem obra e sem furar parede</h1>
       <p class="mt-4 max-w-lg text-lg leading-relaxed text-ink/75">Achadinhos do Mercado Livre escolhidos por avaliação, com o que medir e conferir antes de comprar.</p>
-      <div class="mt-7 flex flex-wrap gap-3">
+      <div class="mt-6 flex flex-wrap gap-3 sm:mt-7">
         <a href="/achadinhos/" class="btn">Ver achadinhos</a>
         <a href="/${areas.cozinha.slug}/" class="btn-ghost">Organização de cozinha</a>
       </div>
     </div>
-    <div class="aspect-[4/3] overflow-hidden rounded-lg border border-line bg-white">${imgTagFor(byId(12), 'h-full w-full object-cover', true)}</div>
+    <div class="hidden aspect-[4/3] overflow-hidden rounded-lg border border-line bg-white sm:block">${imgTagFor(byId(12), 'h-full w-full object-cover', true, '(min-width: 1024px) 600px, 100vw')}</div>
   </div>
 </section>
 
-<section class="wrap pt-14">
+<section id="mais-vendidos" class="wrap pt-8 sm:pt-14">
+  <div class="flex flex-wrap items-end justify-between gap-2">
+    <h2 class="text-2xl font-semibold sm:text-3xl">Mais vendidos</h2>
+    <p class="text-sm text-muted">Ordenados pelo número de vendas no Mercado Livre em ${esc(cfg.dataConsultada)}</p>
+  </div>
+  ${aviso('mt-4')}
+  <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4">${vendidosTop.map((p) => productCard(p)).join('\n')}</div>
+</section>
+
+<section class="wrap pt-16">
   <h2 class="text-2xl font-semibold sm:text-3xl">Comprar por ambiente</h2>
   <div class="mt-6 grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-4">
     ${ambientes.map(([nome, href, id]) => `<a href="${href}" class="group no-underline">
@@ -48,15 +57,6 @@ export function home() {
       <p class="mt-2 text-base font-semibold group-hover:text-olive-700">${nome}</p>
     </a>`).join('\n    ')}
   </div>
-</section>
-
-<section class="wrap pt-16">
-  <div class="flex flex-wrap items-end justify-between gap-2">
-    <h2 class="text-2xl font-semibold sm:text-3xl">Mais vendidos</h2>
-    <p class="text-sm text-muted">Ordenados pelo número de vendas no Mercado Livre em ${esc(cfg.dataConsultada)}</p>
-  </div>
-  ${aviso('mt-4')}
-  <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4">${vendidosTop.map((p) => productCard(p)).join('\n')}</div>
 </section>
 
 <section class="wrap pt-16">
@@ -142,7 +142,7 @@ export function guide(g) {
       <ol class="mt-5 divide-y divide-line overflow-hidden rounded-xl border border-line bg-white">
         ${ids.map((id, i) => { const p = byId(id); return `<li class="flex items-center gap-4 p-3 sm:p-4">
           <span class="hidden h-8 w-8 shrink-0 place-items-center rounded-full bg-ink text-sm font-semibold text-white sm:grid">${i + 1}</span>
-          <div class="h-14 w-14 shrink-0 overflow-hidden rounded-xl border border-line bg-white">${imgTagFor(p, 'h-full w-full object-contain p-1.5')}</div>
+          <div class="h-14 w-14 shrink-0 overflow-hidden rounded-xl border border-line bg-white">${imgTagFor(p, 'h-full w-full object-contain p-1.5', false, '56px')}</div>
           <div class="min-w-0 flex-1"><a href="#p-${p.id}" class="line-clamp-2 text-sm font-semibold leading-snug no-underline hover:text-olive-700">${esc(p.nome)}</a><div class="mt-1">${stars(p, false)} <span class="ml-1 text-xs text-muted">${esc(p.opinioes)}</span></div></div>
           ${buyBtn(p, 'btn-sm hidden shrink-0 sm:inline-flex')}
         </li>`; }).join('\n        ')}

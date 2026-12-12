@@ -7,10 +7,10 @@ export const areas = {
     titulo: 'Cozinha pequena',
     descricao: 'Organização de cozinha pequena: itens de bancada, gaveta e armário para liberar espaço sem reforma.',
     intro: 'Organização de cozinha pequena sem obra: quando a cozinha é pequena, o problema quase nunca é falta de móvel: é falta de lugar fixo para cada coisa. Aqui estão guias e produtos para organizar bancada, gavetas e armários sem obra.',
-    produtoIds: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    produtoIds: [2, 3, 4, 5, 6, 7, 8, 9, 10],
     grupos: [
       { titulo: 'Bancada e pia', ids: [2, 9, 6, 8] },
-      { titulo: 'Armário e gaveta', ids: [5, 10, 3, 1] },
+      { titulo: 'Armário e gaveta', ids: [5, 10, 3] },
       { titulo: 'Geladeira e parede', ids: [4, 7] },
     ],
   },
@@ -34,11 +34,11 @@ export const guides = [
     slug: 'organizacao-cozinha-pequena-liberar-bancada',
     capa: 2,
     area: 'cozinha',
-    titulo: 'Organização de cozinha pequena: 7 itens que liberam a bancada',
-    descricao: 'Sete itens de organização para cozinha pequena que tiram temperos, detergente, escorredor e lixo de cima da bancada.',
+    titulo: 'Organização de cozinha pequena: 6 itens que liberam a bancada',
+    descricao: 'Seis itens de organização para cozinha pequena que tiram temperos, detergente, escorredor e lixo de cima da bancada.',
     intro: [
       'Em cozinha pequena, a bancada vira depósito: temperos, esponja, detergente, escorredor, lixeira. A saída raramente é comprar mais coisa. É tirar o que está solto e dar um lugar fixo para cada item.',
-      'Estes sete itens atacam o que mais costuma ficar espalhado sobre a bancada. Todos foram escolhidos pelo tipo de produto, pela reputação do vendedor e pela nota de quem já comprou, e não por teste nosso.',
+      'Estes seis itens atacam o que mais costuma ficar espalhado sobre a bancada. Todos foram escolhidos pelo tipo de produto, pela reputação do vendedor e pela nota de quem já comprou, e não por teste nosso.',
     ],
     criterios: [
       'Meça antes de comprar: bancada, prateleira e gaveta.',
@@ -47,7 +47,7 @@ export const guides = [
       'Olhe a nota e o número de opiniões: poucas opiniões significam menos histórico, mesmo com nota alta.',
     ],
     sections: [
-      { titulo: 'O que sai da bancada', texto: 'Cada item abaixo substitui algo que hoje está solto.', ids: [2, 9, 6, 8, 1, 5, 7] },
+      { titulo: 'O que sai da bancada', texto: 'Cada item abaixo substitui algo que hoje está solto.', ids: [2, 9, 6, 8, 5, 7] },
     ],
     erros: [
       'Comprar o organizador sem medir o espaço onde ele vai ficar.',
@@ -66,7 +66,7 @@ export const guides = [
     capa: 5,
     area: 'cozinha',
     titulo: 'Como organizar armários de cozinha pequena sem reforma',
-    descricao: 'Seis itens para organizar armários e gavetas de cozinha pequena sem reforma e sem furar nada.',
+    descricao: 'Cinco itens para organizar armários e gavetas de cozinha pequena sem reforma e sem furar nada.',
     intro: [
       'Armário de cozinha pequena costuma ter o mesmo defeito: muito espaço vazio em cima e uma pilha embaixo. Duas prateleiras a mais já mudam isso.',
       'A lista abaixo mistura itens de armário, gaveta e porta. Nenhum deles exige obra, e o único que se prende na parede usa adesivo.',
@@ -77,7 +77,7 @@ export const guides = [
       'Aproveite a altura com prateleira extra e a porta com gancho.',
     ],
     sections: [
-      { titulo: 'Armário, gaveta e porta', texto: 'Itens para dar um lugar fixo a panelas, talheres, mantimentos e temperos.', ids: [5, 10, 3, 1, 2, 7] },
+      { titulo: 'Armário, gaveta e porta', texto: 'Itens para dar um lugar fixo a panelas, talheres, mantimentos e temperos.', ids: [5, 10, 3, 2, 7] },
     ],
     erros: [
       'Instalar prateleira ajustável sem conferir a medida interna do armário.',
