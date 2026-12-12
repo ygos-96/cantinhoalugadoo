@@ -42,7 +42,18 @@ export const vendidos = (p) => p.vendidos.replace('vendidos', '').trim();
 
 export const stars = (p, withCount = true, cls = 'text-sm') => `<span class="inline-flex items-center gap-1.5 whitespace-nowrap ${cls}"><span class="inline-flex items-center gap-1 font-semibold text-ink"><span class="text-[#C9892B]">${icon.star()}</span>${esc(p.nota)}</span>${withCount ? `<span class="text-muted">· ${esc(avaliacoes(p))}</span>` : ''}</span>`;
 
-export const imgTagFor = (p, cls = '', eager = false) => `<img src="${esc(p.img)}" alt="${esc(p.nome)}" width="800" height="800" ${eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" class="${cls}">`;
+// Fotos do ML em 3 tamanhos: 320 px (~10 KB), 640 px (~25 KB) e a original (~1000 px, ~100 KB).
+// O navegador escolhe a menor que serve para a tela; no celular quase nunca baixa a original.
+const ML_IMG = /^(https:\/\/http2\.mlstatic\.com\/D_NQ_NP_)(?:2X_)?(.+?)-[A-Z](-[^/]*)?\.webp$/;
+export const SIZES_CARD = '(min-width: 1024px) 300px, (min-width: 640px) 33vw, 50vw';
+export const srcsetFor = (img) => {
+  const m = String(img).match(ML_IMG);
+  return m ? `${m[1]}${m[2]}-V.webp 320w, ${m[1]}2X_${m[2]}-V.webp 640w, ${img} 1000w` : '';
+};
+export const imgTagFor = (p, cls = '', eager = false, sizes = SIZES_CARD) => {
+  const ss = srcsetFor(p.img);
+  return `<img src="${esc(p.img)}"${ss ? ` srcset="${esc(ss)}" sizes="${esc(sizes)}"` : ''} alt="${esc(p.nome)}" width="800" height="800" ${eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" class="${cls}">`;
+};
 
 export const buyBtn = (p, cls = '') => `<a class="btn !px-3 ${cls}" href="${esc(p.link)}" target="_blank" rel="sponsored nofollow noopener">Ver no Mercado Livre ${icon.arrowUpRight('hidden h-4 w-4 sm:block')}<span class="sr-only"> (abre em nova aba)</span></a>`;
 
@@ -73,7 +84,7 @@ export function productRow(p, n) {
   const bs = badges(p);
   return `<article id="p-${p.id}" class="reveal grid gap-5 rounded-xl border border-line bg-white p-4 sm:p-6 md:grid-cols-[250px_1fr] md:gap-8">
   <div class="relative aspect-[4/3] overflow-hidden rounded-lg border border-line bg-white md:aspect-square">
-    ${imgTagFor(p, 'h-full w-full object-contain p-4')}
+    ${imgTagFor(p, 'h-full w-full object-contain p-4', false, '(min-width: 768px) 250px, 100vw')}
     <span class="absolute left-3 top-3 grid h-8 w-8 place-items-center rounded-full bg-ink text-sm font-semibold text-white">${n}</span>
   </div>
   <div class="flex min-w-0 flex-col">
@@ -96,7 +107,7 @@ export function guideCard(g, byIdFn = byId) {
   const a = areas[g.area];
   const p = byIdFn(g.capa || g.sections[0].ids[0]);
   return `<a href="/guias/${g.slug}/" class="group flex flex-col no-underline">
-  <div class="aspect-[16/10] overflow-hidden rounded-lg border border-line bg-white">${imgTagFor(p, 'h-full w-full object-contain p-6 transition duration-300 group-hover:scale-[1.03]')}</div>
+  <div class="aspect-[16/10] overflow-hidden rounded-lg border border-line bg-white">${imgTagFor(p, 'h-full w-full object-contain p-6 transition duration-300 group-hover:scale-[1.03]', false, '(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw')}</div>
   <p class="eyebrow mt-4">${esc(a.titulo)}</p>
   <h3 class="mt-1.5 text-xl font-semibold leading-snug group-hover:text-olive-700">${esc(g.titulo)}</h3>
   <p class="mt-1.5 line-clamp-1 text-sm text-muted">${esc(g.descricao)}</p>
