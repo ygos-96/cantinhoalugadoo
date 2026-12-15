@@ -19,12 +19,12 @@ export const areas = {
     titulo: 'Decoração de apartamento alugado',
     descricao: 'Decoração para apartamento alugado: paredes, janelas, tapete e luz que não pedem obra nem furo na parede.',
     intro: 'Decoração de apartamento alugado sem obra: em apartamento alugado, quase tudo que muda o visual precisa ser reversível. Aqui estão guias e produtos que dispensam obra e, na maioria dos casos, furo na parede.',
-    produtoIds: [11, 12, 13, 14, 16, 17, 18, 19, 20],
+    produtoIds: [11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26],
     grupos: [
       { titulo: 'Paredes', ids: [16, 17] },
-      { titulo: 'Janela', ids: [19, 20] },
-      { titulo: 'Chão', ids: [18] },
-      { titulo: 'Luz', ids: [11, 12, 13, 14] },
+      { titulo: 'Janela', ids: [19, 20, 26] },
+      { titulo: 'Chão', ids: [18, 24, 25] },
+      { titulo: 'Luz', ids: [11, 12, 13, 14, 21, 22, 23] },
     ],
   },
 };
