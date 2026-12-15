@@ -9,9 +9,9 @@ export const topics = [
     descricao: 'Cortina blackout e varão extensível sem furos: o que medir e conferir antes de comprar para apartamento alugado.',
     intro: [
       'Em apartamento alugado, a cortina costuma ser a mudança que mais transforma o ambiente e a que mais esbarra na regra do contrato: furar o gesso ou a alvenaria para o suporte do varão nem sempre é permitido.',
-      'Esta página reúne uma cortina blackout e um varão extensível que, segundo o anúncio, dispensa furos.',
+      'Esta página reúne uma cortina blackout, um varão extensível e uma cortina que prende com velcro. Segundo os anúncios, o varão e a cortina de velcro dispensam furos.',
     ],
-    ids: [19, 20],
+    ids: [19, 20, 26],
     dicas: [
       'Meça a largura da janela e a altura do varão até o chão antes de olhar o tamanho da cortina.',
       'Varão sem furo segura menos peso: compare o peso máximo do varão com o de uma cortina de tecido grosso.',
